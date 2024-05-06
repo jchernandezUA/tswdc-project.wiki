@@ -3,7 +3,7 @@
 
 ### Pruebas E2E
 
-[Funcionalidades](Lista-Funcionalidades)
+[Funcionalidades](Listado-de-Funcionalidades)
 
 [Escenarios](Escenarios)
 
