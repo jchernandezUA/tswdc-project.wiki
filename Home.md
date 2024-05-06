@@ -1,1 +1,10 @@
-Welcome to the tswdc-project wiki!
+
+## Semana 5
+
+### Pruebas E2E
+
+[Funcionalidades](Lista-Funcionalidades)
+
+[Escenarios](Escenarios)
+
+[Pros - Contras](Pros-Contras)
