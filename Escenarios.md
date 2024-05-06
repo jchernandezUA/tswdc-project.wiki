@@ -2,7 +2,7 @@
 
 ### Escenarios
 |Escenario| Descripción| Responsable |
-|---------|------------|
+|---------|------------|-------------|
 |    Cambiar contraseña|||
 |    Editar características del perfil||
 |    Programar post.|||
