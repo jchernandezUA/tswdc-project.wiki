@@ -10,6 +10,9 @@
 ### Errores
 [Lista de errores](https://github.com/jchernandezUA/tswdc-project/issues)
 
+### Pros Contras VRT
+[Pros y contras](Pros-contra-vrt)
+
 
 ## Semana 5
 
