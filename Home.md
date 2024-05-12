@@ -1,5 +1,9 @@
 ## Semana 6
 
+### Funcionalidades
+
+[Funcionalidades semana 6] https://github.com/jchernandezUA/tswdc-project/wiki/Listado-de-funcionalidades#semana-6
+
 ### Escenarios Ghost 3.42
 [Escenarios de funciones Ghost 3.42](https://github.com/jchernandezUA/tswdc-project/wiki/Escenarios#v342)
 
