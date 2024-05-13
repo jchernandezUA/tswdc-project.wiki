@@ -11,7 +11,7 @@
 [Lista de errores](https://github.com/jchernandezUA/tswdc-project/issues)
 
 ### Pros Contras VRT
-[Pros y contras](Pros-contra-vrt)
+[Pros y contras](https://github.com/jchernandezUA/tswdc-project/wiki/Pros-contra-Visual-Regression-Testing)
 
 
 ## Semana 5
