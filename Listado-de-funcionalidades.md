@@ -23,10 +23,13 @@
 ## Semana 6
 | Identificador             | Nombre                        |
 |---------------------------|-------------------------------|
-|Inicio de sesión| Iniciar sesión como administrado con usuario y contraseña| |
-|Cambiar contraseña| Cambiar la contraseña del administrador |
-|Administrar Post| Administración de post, crear, programar, borrar, editar publicar para el contenido del sitio|
-|Administrar Tags| Administración de tags, alta, baja, para filtro o manejo de post|
-|Agregar un nuevo admin| Invitar por correo a un nuevo administrador de sitio|
-|Administrar páginas | Crear una nueva pagina para el sitio |
-|Cambiar ajustes de sitio| Cambiar ajustes como el idioma en el que se presenta el sitio|
+| Cambiar contraseña | Permite a los usuarios cambiar su contraseña actual por una nueva, manteniendo la seguridad de su cuenta.
+| Crear post | Permite a los usuarios redactar y publicar nuevos contenidos, como artículos, blogs, etc.
+| Eliminar post | Permite a los usuarios eliminar contenidos publicados que ya no deseen que estén disponibles en el sitio.
+| Editar un post | Permite a los usuarios modificar el contenido de un post existente, como corregir errores, actualizar información, etc.
+| Agregar tag a post | Permite a los usuarios asociar etiquetas o categorías a un post para organizar y clasificar el contenido.
+| Agregar ítem de menú | Permite a los administradores personalizar la navegación del sitio agregando nuevos elementos de menú.
+| Editar título y descripción del sitio web | Permite a los administradores modificar el título y la descripción del sitio web.
+| Editar ítem menú | Permite a los administradores modificar los elementos del menú existentes.
+| Hacer sitio web privado | Permite a los administradores restringir el acceso al sitio web, haciéndolo privado y requiriendo autenticación para acceder.
+| Agregar un nuevo admin | Permite a los administradores otorgar privilegios administrativos a otros usuarios, convirtiéndolos en administradores del sistema.
