@@ -3,7 +3,7 @@
 | --------- | ----------- | ----------- |
 | Cambiar contraseña | Permite a los usuarios cambiar su contraseña de acceso al sistema. | José Hernández |
 | Editar características del perfil | Permite a los usuarios modificar la información personal en su perfil de usuario, como nombre, foto, biografía, etc. | José Hernández |
-| Programar post. | Permite a los usuarios programar la publicación de una entrada en el blog para una fecha y hora específicas en el futuro. | Miguel Ruiz |
+| Filtar post Programados| Permite a los usuarios filtrar post que esten programados en el blog. | Miguel Ruiz |
 | Crear post. | Permite a los usuarios redactar y publicar nuevas entradas en el blog. | Miguel Ruiz |
 | Eliminar post. | Permite a los usuarios eliminar entradas existentes del blog. | Miguel Ruiz |
 | Editar un post. | Permite a los usuarios modificar el contenido de una entrada existente en el blog. | Miguel Ruiz |
