@@ -1,5 +1,6 @@
 ## Semana 6
 
+
 ### Funcionalidades
 
 [Funcionalidades semana 6](https://github.com/jchernandezUA/tswdc-project/wiki/Listado-de-funcionalidades#semana-6)
@@ -13,6 +14,7 @@
 ### Pros Contras VRT
 [Pros y contras](https://github.com/jchernandezUA/tswdc-project/wiki/Pros-contra-Visual-Regression-Testing)
 
+### Video
 
 ## Semana 5
 
