@@ -15,7 +15,7 @@
 [Pros y contras](https://github.com/jchernandezUA/tswdc-project/wiki/Pros-contra-Visual-Regression-Testing)
 
 ### Video
-
+[Video](https://drive.google.com/drive/folders/1D-XgQSZl5jp3OFHBvbymI1axUD-DAj7A?usp=drive_link)
 ## Semana 5
 
 ### Aplicación desplegada en Amazon AWS Lightsail:
