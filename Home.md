@@ -1,3 +1,13 @@
+## Semana 7
+
+### Descripción de estragias Kraken
+
+
+
+### Descripción de estragias Cypress
+
+
+
 ## Semana 6
 
 
