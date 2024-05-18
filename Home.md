@@ -1,10 +1,10 @@
 ## Semana 7
 
-### Descripción de estragias Kraken
+### Descripción de estrategias Kraken
 
 
 
-### Descripción de estragias Cypress
+### Descripción de estrategias Cypress
 
 
 
