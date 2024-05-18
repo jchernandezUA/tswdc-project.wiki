@@ -2,11 +2,11 @@
 
 ### Descripción de estrategias Kraken
 
-
+[Estrategias Kraken](https://github.com/jchernandezUA/tswdc-project/wiki/Descripci%C3%B3n-de-estrategias#descripci%C3%B3n-de-estrategias-kraken)
 
 ### Descripción de estrategias Cypress
 
-
+[Estrategias Cypress](https://github.com/jchernandezUA/tswdc-project/wiki/Descripci%C3%B3n-de-estrategias#descripci%C3%B3n-de-estrategias-cypress)
 
 ## Semana 6
 
