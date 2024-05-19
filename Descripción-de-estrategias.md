@@ -1,4 +1,4 @@
-## Descripción de estrategias Kraken hola
+## Descripción de estrategias Kraken
 
 ### Pool de Datos A-Priori
 
@@ -20,3 +20,22 @@ Integración: En este caso de Kraken se hizo uso de su integración con la libre
 
 
 ## Descripción de estrategias Cypress
+
+### Pool de Datos A-Priori
+
+Descripción: Esta estrategia implica la organización anticipada de un conjunto de datos, basada en el conocimiento previo de la aplicación, específicamente en este caso, Ghost.
+
+Integración: Se emplean archivos JSON generados en Cucumber, los cuales se dividen según el tipo de prueba. Estos archivos JSON sirven como el conjunto de datos predefinidos durante las pruebas.
+
+### Pool de Datos (Pseudo) Aleatorio Dinámico
+
+Descripción: Esta estrategia implica la anticipada organización de un conjunto de datos específicamente para un escenario, basándose en el conocimiento previo de la aplicación, en este caso, Ghost.
+
+Integración: En Cucumber, se crea una API que expone un JSON. Mediante Cypress, realizamos una solicitud (request) para obtener este conjunto de datos dinámicos y utilizarlos dentro de nuestras pruebas.
+
+
+### Escenario con datos aleatorios (Random)
+
+Descripción: Esta estrategia genera secuencias de prueba con datos aleatorios para simular diversas entradas y el comportamiento impredecible de los usuarios.
+
+Integración: Se emplea la librería FAKER para proporcionar datos aleatorios, estos datos aleatorios se utilizan en pruebas de frontera y otros tipos de pruebas.
