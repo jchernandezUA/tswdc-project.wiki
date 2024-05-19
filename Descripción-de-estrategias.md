@@ -1,10 +1,10 @@
-## Descripción de estrategias Kraken
+## Descripción de estrategias Cypress
 
 ### Pool de Datos A-Priori
 
-Descripción: Esta estrategia consiste en un conjunto predefinido de datos organizados antes de las pruebas, basados en conocimientos previos de la aplicación, en este caso Ghost.
+Descripción: Esta estrategia consiste en un conjunto predefinido de datos organizados antes de las pruebas, basados en conocimientos previos de la aplicación, en este caso Ghost; 
 
-Integración: Utilizamos estructuras como los Scenario Outlines para definir estos datos, en el caso de Kraken fue posible a través de la definición Cucumber del escenario.
+Integración: En cypress se usaron archivos JSON generados en Cucumber los cuales se separaron dependiendo el tipo de prueba, estos Json actuan como el conjunto de datos predefinidos para estas preubas. 
 
 ### Pool de Datos (Pseudo) Aleatorio Dinámico
 
