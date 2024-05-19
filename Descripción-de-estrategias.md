@@ -1,4 +1,4 @@
-## Descripción de estrategias Kraken
+## Descripción de estrategias Kraken hola
 
 ### Pool de Datos A-Priori
 
